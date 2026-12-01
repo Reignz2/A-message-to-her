@@ -4,6 +4,7 @@
     padding: 0;
     box-sizing: border-box;
 }
+
 body {
     font-family: 'Georgia', serif;
     background: linear-gradient(
@@ -16,13 +17,15 @@ body {
     min-height: 100vh;
     padding: 20px;
 }
-/* PASSWPORD SCREEN */
-#lockscreen {
+
+/* PASSWORD SCREEN */
+#lockScreen {
     min-height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
 }
+
 .lock-card {
     background: rgba(255, 255, 255, 0.08);
     padding: 40px 25px;
@@ -30,21 +33,25 @@ body {
     text-align: center;
     width: 100%;
     max-width: 420px;
-    border: 0 1px 40px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
 }
+
 .lock-heart {
     font-size: 50px;
     margin-bottom: 20px;
 }
+
 .lock-card h1 {
     margin-bottom: 15px;
     font-size: 28px;
 }
+
 .lock-card p {
     color: #e8cbd9;
     line-height: 1.7;
     margin-bottom: 20px;
 }
+
 input[type="password"] {
     width: 100%;
     padding: 15px;
@@ -62,17 +69,29 @@ button {
     border: none;
     transition: 0.3s ease;
 }
+
+.main-button {
+    padding: 14px 24px;
+    border-radius: 25px;
+    background: #e8a6c5;
+    color: #30172a;
+    font-size: 16px;
+    font-weight: bold;
+}
+
 .main-button:hover {
     background: #f5c5da;
     transform: scale(1.02);
 }
+
 #error {
     color: #ffb3b3;
+    margin-top: 12px;
 }
 
 /* MAIN WEBSITE */
 .container {
-    display: block;
+    display: none;
     max-width: 850px;
     margin: auto;
 }
@@ -82,16 +101,19 @@ button {
     text-align: center;
     padding: 60px 20px 40px;
 }
+
 .heart {
     font-size: 60px;
     margin-bottom: 20px;
     animation: heartbeat 2s infinite;
 }
+
 .hero h1 {
     font-size: 35px;
     margin-bottom: 20px;
     color: #ffe1ef;
 }
+
 .hero p {
     line-height: 1.8;
     color: #e8cbd9;
@@ -118,9 +140,10 @@ button {
     padding: 12px 20px;
     background: rgba(255, 255, 255, 0.1);
     color: white;
-    border: 12px 20px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
     border-radius: 30px;
 }
+
 .music-button:hover {
     background: #e8a6c5;
     color: #30172a;
@@ -135,27 +158,33 @@ details {
     overflow: hidden;
     transition: 0.3s;
 }
+
 details:hover {
     border-color: #e8a6c5;
-    transform: translate(-5px);
+    transform: translateX(-5px);
 }
+
 summary {
     padding: 22px;
     cursor: pointer;
     list-style: none;
 }
-summary::webkit-details-marker {
+
+summary::-webkit-details-marker {
     display: none;
 }
+
 summary::after {
     content: "+";
     float: right;
     font-size: 24px;
     color: #e8a6c5;
 }
+
 details[open] summary::after {
     content: "-";
 }
+
 .heading {
     display: flex;
     align-items: center;
@@ -163,6 +192,7 @@ details[open] summary::after {
     font-size: 18px;
     font-weight: bold;
 }
+
 .number {
     display: flex;
     background: #e8a6c5;
@@ -180,6 +210,7 @@ details[open] summary::after {
     padding: 0 25px 25px;
     border-top: 1px solid rgba(255, 255, 255, 0.1);
 }
+
 .message p {
     line-height: 1.9;
     margin-top: 20px;
@@ -192,6 +223,7 @@ details[open] summary::after {
     margin-top: 50px;
     margin-bottom: 40px;
 }
+
 .final-button {
     background: linear-gradient(
         135deg,
@@ -204,9 +236,11 @@ details[open] summary::after {
     font-size: 17px;
     font-weight: bold;
 }
+
 .final-button:hover {
     transform: scale(1.05);
 }
+
 #finalLetter {
     display: none;
     background: rgba(255, 255, 255, 0.08);
@@ -216,15 +250,18 @@ details[open] summary::after {
     text-align: left;
     border: 1px solid rgba(255, 255, 255, 0.2);
 }
-#finalLetter  h2 {
+
+#finalLetter h2 {
     text-align: center;
     margin-bottom: 25px;
     color: #ffe1ef;
 }
+
 #finalLetter p {
     line-height: 1.9;
     margin-bottom: 20px;
 }
+
 .signature {
     text-align: center;
     margin-top: 35px;
