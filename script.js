@@ -1,15 +1,13 @@
-// PASSWORD SETTING 
+// PASSWORD SETTING
 const correctPassword = "March 2025";
 
 // UNLOCK THE WEBSITE
-
 function unlock() {
-
     const password = document.getElementById("password").value;
-    const error = document.getElementById("password");
-    
+    const error = document.getElementById("error");
+
     if (password === correctPassword) {
-        document.getElementById("lockScreen").styledisplay = "none";
+        document.getElementById("lockScreen").style.display = "none";
         document.getElementById("mainPage").style.display = "block";
         error.textContent = "";
         window.scrollTo({
@@ -19,7 +17,6 @@ function unlock() {
     } else {
         error.textContent = "Incorrect password. Try again.";
     }
-    
 }
 
 // PRESS ENTER TO UNLOCK
@@ -29,17 +26,18 @@ document.getElementById("password").addEventListener("keypress", function(event)
     }
 });
 
-// MUSIC SETTINGS 
-
+// MUSIC SETTINGS
 function toggleMusic() {
-    const music = document.getElementById("musi");
+    const music = document.getElementById("music");
 
     if (!music) {
         alert("Music file not found.");
+        return;
     }
+
     if (music.paused) {
         music.play().catch(function() {
-            alert("unable to play music. Please check the music file.");
+            alert("Unable to play music. Please check the music file.");
         });
     } else {
         music.pause();
@@ -47,11 +45,11 @@ function toggleMusic() {
 }
 
 // DISPLAY THE FINAL MESSAGE
- function showFinalLetter() {
+function showFinalLetter() {
     const finalLetter = document.getElementById("finalLetter");
     finalLetter.style.display = "block";
     finalLetter.scrollIntoView({
         behavior: "smooth",
         block: "center"
     });
- }
+}
