@@ -47,9 +47,17 @@ function toggleMusic() {
 // DISPLAY THE FINAL MESSAGE
 function showFinalLetter() {
     const finalLetter = document.getElementById("finalLetter");
-    finalLetter.style.display = "block";
-    finalLetter.scrollIntoView({
-        behavior: "smooth",
-        block: "center"
-    });
+    const finalButton = document.querySelector(".final-button");
+
+    if (finalLetter.style.display === "block") {
+        finalLetter.style.display = "none";
+        finalButton.textContent = "💌 Open the final message";
+    } else {
+        finalLetter.style.display = "block";
+        finalButton.textContent = "💌 Close the final message";
+        finalLetter.scrollIntoView({
+            behavior: "smooth",
+            block: "center"
+        });
+    }
 }
